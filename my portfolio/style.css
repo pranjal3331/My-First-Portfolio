@@ -1,0 +1,28 @@
+body {
+  font-family: Verdana;
+  background-color: #f9fbe7;
+  text-align: center;
+}
+
+header {
+  background-color: #8bc34a;
+  padding: 20px;
+  color: white;
+}
+
+nav a {
+  margin: 15px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  margin-top: 30px;
+  background-color: #aed581;
+  padding: 10px;
+}
